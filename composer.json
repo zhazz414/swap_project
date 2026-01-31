@@ -1,0 +1,19 @@
+{
+  "name": "swap/swap-proj",
+  "description": "SWAP Project",
+  "type": "project",
+  "require": {},
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "SwapProj\\": "shared/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "SwapProj\\Tests\\": "tests/"
+    }
+  }
+}
